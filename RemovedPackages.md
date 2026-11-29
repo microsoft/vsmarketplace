@@ -7,11 +7,14 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| ArcThemes.vscode-theme-onedark-extended | 11/29/2026 | Malware |
+| ArcThemes.vscode-theme-darcula-pro-extended | 11/29/2026 | Malware |
+| ArcThemes.atom-material-theme-extended | 11/29/2026 | Malware |
+| ArcThemes.material-palenight-theme-extended | 11/29/2026 | Malware |
 | datautility.datautility-labs | 11/29/2026 | Malware |
 | datautility.data-utility-labs| 11/29/2026 | Malware |
 | Honeycut.gta-iv-theme | 11/29/2026 | Malware |
 | MangoThemes.gta-6-theme-extended | 11/29/2026 | Malware |
-| ArcThemes.vscode-theme-onedark-extended| 11/28/2026 | Impersonation |
 | roberto-menezes.git-dock | 11/27/2026 | Untrustworthy |
 | ForgeGUI.forgegui-studio | 11/27/2026 | Untrustworthy |
 | alex09x.rust-intelligence | 11/25/2026 | Malware |
