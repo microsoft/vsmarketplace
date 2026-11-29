@@ -7,6 +7,8 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| datautility.datautility-labs | 11/29/2026 | Malware |
+| datautility.data-utility-labs| 11/29/2026 | Malware |
 | Honeycut.gta-iv-theme | 11/29/2026 | Malware |
 | MangoThemes.gta-6-theme-extended | 11/29/2026 | Malware |
 | ArcThemes.vscode-theme-onedark-extended| 11/28/2026 | Impersonation |
