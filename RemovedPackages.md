@@ -7,6 +7,9 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| Walke.gta-iv-theme-extended2 | 11/30/2026 | Malware |
+| Windon.gta-iv-theme-extended | 11/30/2026 | Malware |
+| Ginnis.gta-iv-theme-extended3| 11/30/2026 | Malware |
 | ArcThemes.vscode-theme-onedark-extended | 11/29/2026 | Malware |
 | ArcThemes.vscode-theme-darcula-pro-extended | 11/29/2026 | Malware |
 | ArcThemes.atom-material-theme-extended | 11/29/2026 | Malware |
