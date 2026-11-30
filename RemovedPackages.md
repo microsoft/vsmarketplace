@@ -7,6 +7,8 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| ayushsshukla.lilim | 11/30/2026 | Untrustworthy |
+| centertest.centertest-live | 11/30/2026 | Untrustworthy |
 | mtunique.vim-fcitx-remote | 11/30/2026 | Impersonation |
 | vscodevim-sneak-fork.vscodevim-sneak-fork | 11/30/2026 | Impersonation |
 | afiska.afiska-code | 11/29/2026 | Malware |
