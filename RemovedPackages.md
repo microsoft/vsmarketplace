@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| afiska.afiska-code | 11/30/2026 | Malware |
 | Walke.gta-iv-theme-extended2 | 11/29/2026 | Malware |
 | Windon.gta-iv-theme-extended | 11/29/2026 | Malware |
 | Ginnis.gta-iv-theme-extended3| 11/29/2026 | Malware |
