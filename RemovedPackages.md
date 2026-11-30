@@ -7,6 +7,22 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| ayushsshukla.lilim | 11/30/2026 | Untrustworthy |
+| centertest.centertest-live | 11/30/2026 | Untrustworthy |
+| mtunique.vim-fcitx-remote | 11/30/2026 | Impersonation |
+| vscodevim-sneak-fork.vscodevim-sneak-fork | 11/30/2026 | Impersonation |
+| datautility.datautility-labs | 11/29/2026 | Malware |
+| datautility.data-utility-labs| 11/29/2026 | Malware |
+| afiska.afiska-code | 11/29/2026 | Malware |
+| Walke.gta-iv-theme-extended2 | 11/29/2026 | Malware |
+| Windon.gta-iv-theme-extended | 11/29/2026 | Malware |
+| Ginnis.gta-iv-theme-extended3| 11/29/2026 | Malware |
+| ArcThemes.vscode-theme-onedark-extended | 11/29/2026 | Malware |
+| ArcThemes.vscode-theme-darcula-pro-extended | 11/29/2026 | Malware |
+| ArcThemes.atom-material-theme-extended | 11/29/2026 | Malware |
+| ArcThemes.material-palenight-theme-extended | 11/29/2026 | Malware |
+| Honeycut.gta-iv-theme | 11/29/2026 | Malware |
+| MangoThemes.gta-6-theme-extended | 11/29/2026 | Malware |
 | roberto-menezes.git-dock | 11/27/2026 | Untrustworthy |
 | ForgeGUI.forgegui-studio | 11/27/2026 | Untrustworthy |
 | alex09x.rust-intelligence | 11/25/2026 | Malware |
