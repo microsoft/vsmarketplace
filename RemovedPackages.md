@@ -12,7 +12,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 | HMCTS.hmcts-builds | 12/1/2026 | Impersonation |
 | irsooti.opencode-models | 12/1/2026 | Impersonation |
 | OrangeX4.hsnips | 12/1/2026 | Impersonation |
-| employee-agents.Employee-agents-ide | 12/1/2026 | malware |
+| employee-agents.Employee-agents-ide | 12/1/2026 | Malware |
 | ayushsshukla.lilim | 11/30/2026 | Untrustworthy |
 | centertest.centertest-live | 11/30/2026 | Untrustworthy |
 | mtunique.vim-fcitx-remote | 11/30/2026 | Impersonation |
