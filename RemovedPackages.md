@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| QuantumWizardz.threatlens-vscode | 12/1/2026 | Untrustworthy |
 | kjnjkn.gpt-code-antigravity | 12/1/2026 | Malware |
 | HMCTS.hmcts-builds | 12/1/2026 | Impersonation |
 | irsooti.opencode-models | 12/1/2026 | Impersonation |
