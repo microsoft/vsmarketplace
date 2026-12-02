@@ -90,13 +90,13 @@ configuration:
             then:
               - removeLabel:
                   label: needs-typeLabel
-    - description: Close duplicate issues automatically
+         - description: Close duplicate issues automatically
         triggerOnOwnActions: false
         if:
           - payloadType: Issues
           - isOpen
           - labelAdded:
-              label: Type:Duplicate
+              label: Type:duplicate
         then:
           - addReply:
               reply: |
