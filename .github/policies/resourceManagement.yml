@@ -90,6 +90,27 @@ configuration:
             then:
               - removeLabel:
                   label: needs-typeLabel
+      - description: Close duplicate issues automatically
+        triggerOnOwnActions: false
+        if:
+          - payloadType: Issues
+          - isOpen
+          - labelAdded:
+              label: Type:duplicate
+        then:
+          - addReply:
+              reply: |
+                ${issueAuthor},
+
+                Thank you for reaching out.
+
+                This issue has been identified as a duplicate of an existing issue. We are closing this issue to avoid duplicate tracking.
+
+                Please follow the existing issue for further updates.
+
+                Regards,
+                VS Marketplace Team
+          - closeIssue
       - description: Redirect Customer Support issues to VS Marketplace Support and close the issue
         triggerOnOwnActions: false
         if:
