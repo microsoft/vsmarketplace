@@ -90,7 +90,7 @@ configuration:
             then:
               - removeLabel:
                   label: needs-typeLabel
-         - description: Close duplicate issues automatically
+      - description: Close duplicate issues automatically
         triggerOnOwnActions: false
         if:
           - payloadType: Issues
