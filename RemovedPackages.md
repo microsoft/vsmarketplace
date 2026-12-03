@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| LeArtiste.focus-sounds-adhd	| 12/3/2026	| Untrustworthy |
 | lightambriz.gta-iv-theme-extended-4	| 12/3/2026	| Malware |
 | lightambriz.gta-iv-theme-extended-5	| 12/3/2026|	Malware |
 | r3basecraft.whoopsie|	12/3/2026 |	Malware |
