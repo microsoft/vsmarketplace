@@ -7,15 +7,15 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
-|lightambriz.gta-iv-theme-extended-4	|12/3/2026	|Malware|
-|lightambriz.gta-iv-theme-extended-5	|12/3/2026|	Malware
-|r3basecraft.whoopsie|	12/3/2026|	Malware|
-|brokkeskold52.theme-cobalt5	|12/3/2026|	Malware|
-|brokkeskold52.theme-cobalt6|	12/3/2026	|Malware|
-|brokkeskold52.theme-cobalt12|	12/3/2026|	Malware|
-|brokkeskold52.theme-cobalt4|	12/3/2026	|Malware|
-|rebasecraft-srl.unicredit-oops-detector|	12/3/2026|	Malware|
-|sprintkeep.time-tracking-timesheets	|12/3/2026	|Malware
+| lightambriz.gta-iv-theme-extended-4	| 12/3/2026	| Malware |
+| lightambriz.gta-iv-theme-extended-5	| 12/3/2026|	Malware |
+| r3basecraft.whoopsie|	12/3/2026 |	Malware |
+| brokkeskold52.theme-cobalt5	|12/3/2026|	Malware |
+| brokkeskold52.theme-cobalt6 |	12/3/2026	|Malware |
+| brokkeskold52.theme-cobalt12 |	12/3/2026|	Malware |
+| brokkeskold52.theme-cobalt4 |	12/3/2026	|Malware |
+| rebasecraft-srl.unicredit-oops-detector |	12/3/2026 |	Malware |
+| sprintkeep.time-tracking-timesheets	| 12/3/2026	| Malware |
 | employee-agents-extension.employee-agents-extension | 12/3/2026 | Malware |
 | KiviroThemes.github-vscode-theme | 12/3/2026 | Impersonation |
 | QuantumWizardz.threatlens-vscode | 12/1/2026 | Untrustworthy |
