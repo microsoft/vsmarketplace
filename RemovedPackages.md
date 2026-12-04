@@ -7,6 +7,15 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| i2288probe.i2288poc | 12/03/2026 | Untrustworthy |
+| confortoapo.min-theme2 | 12/03/2026 | Malware |
+| LeArtiste.focus-sounds-adhd	| 12/3/2026	| Untrustworthy |
+| wainiokaylor.min-theme3	| 12/3/2026	| Malware |
+| elmorefugler77.gta-iv-theme-extended8	| 12/3/2026	| Malware |
+| ebas3craftsrl.unicredit-facepalm-prevention	| 12/3/2026	| Malware |
+| mussellsielski.gta-iv-theme-extended7	| 12/3/2026	| Malware |
+| rebas3craftsrl.unicredit-facepalm-prevention | 12/3/2026	| Malware |
+| zanellaivanoff.gta-iv-theme-extended6 | 12/3/2026	| Malware |
 | lightambriz.gta-iv-theme-extended-4	| 12/3/2026	| Malware |
 | lightambriz.gta-iv-theme-extended-5	| 12/3/2026|	Malware |
 | r3basecraft.whoopsie|	12/3/2026 |	Malware |
