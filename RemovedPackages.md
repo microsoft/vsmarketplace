@@ -7,7 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
-| confortoapo.min-theme2 | 12/04/2026 | Malware
+| confortoapo.min-theme2 | 12/03/2026 | Malware
 | LeArtiste.focus-sounds-adhd	| 12/3/2026	| Untrustworthy |
 | lightambriz.gta-iv-theme-extended-4	| 12/3/2026	| Malware |
 | lightambriz.gta-iv-theme-extended-5	| 12/3/2026|	Malware |
