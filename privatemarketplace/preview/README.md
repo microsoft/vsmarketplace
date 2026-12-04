@@ -17,6 +17,8 @@ The Private Marketplace ships with these core capabilities:
 - **Flexible storage options**: Publish and manage extensions using either a file system directory or Azure Artifacts storage.
 - **Upstreaming**: [Optional] Include public extensions automatically from the [Visual Studio Marketplace](https://marketplace.visualstudio.com).
 - **Rehosting**: [Optional] Download and host extensions from the Public Visual Studio Marketplace for additional security governance and air-gapped environments.
+- **Extension allowlist**: [Optional] Control which publishers, extensions, and versions are allowed using [server-side rules or VS Code device management policy](#33-configuring-allowed-extensions).
+- **Extension cooldown**: [Optional, disabled by default] Delay offering newly updated public extension versions by a [configurable cooldown period](#optional-cooldown-for-public-extension-versions), with exemptions for selected extensions.
 - **Centralized rollout**: Roll out the Private Marketplace to your team through centralized group policy on Windows, macOS and Linux.
 - **Install and automatic updates**: Search and install extensions directly from VS Code and Visual Studio 2026. Receive automatic updates for new versions in the Private Marketplace.
 
@@ -497,6 +499,40 @@ A rule key is `*`, a publisher (`microsoft`), or a single extension (`ms-python.
 > The service fails closed. If the policy cannot be loaded, or contains an invalid key, everything is denied rather than allowed. Note also that **no** configuration means allow all, while an explicitly empty `{}` policy means deny all.
 
 Policy changes take effect within one refresh interval, 300 seconds by default. In Azure Container Apps the rules are typically supplied as a single minified `AllowedExtensions` environment variable; use the `Set-AllowedExtensions.ps1` helper in the [deployment scripts](https://aka.ms/vspm/scripts), which verifies the stored value is still valid JSON afterwards.
+
+### Additional allowlist examples
+
+Use each example as a separate policy; remove previous allowlist settings before
+trying another.
+
+**Allow only selected extensions:**
+
+```env
+Marketplace__AllowedExtensions__*=false
+Marketplace__AllowedExtensions__GitHub.Copilot=true
+Marketplace__AllowedExtensions__ms-python.python=true
+```
+
+Only the two specified extensions are allowed; all others are denied.
+
+**Block one extension, allow everything else:**
+
+```env
+Marketplace__AllowedExtensions__*=true
+Marketplace__AllowedExtensions__GitHub.Copilot=false
+```
+
+The extension-specific rule takes precedence over the wildcard rule.
+
+**Allow only selected versions of one extension, allow all other extensions:**
+
+```env
+Marketplace__AllowedExtensions={"*":true,"ms-python.python":["2024.2.0","2024.4.0"]}
+```
+
+Replace the example versions with the versions your organization has approved.
+Version arrays must use an extension identifier (`publisher.extension`), not a
+publisher-only key.
 
 ## 3.4. Configure Display Names for publishers
 
