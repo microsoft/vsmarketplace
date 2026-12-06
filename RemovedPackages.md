@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| Ebola-Chan-bot.copilot-chat-injection	| 12/6/2026	| Malware |
 | Ebola-Chan-bot.RemoteSSH-server-installer	| 12/5/2026	| Malware |
 | i2288probe.i2288poc | 12/03/2026 | Untrustworthy |
 | confortoapo.min-theme2 | 12/03/2026 | Malware |
