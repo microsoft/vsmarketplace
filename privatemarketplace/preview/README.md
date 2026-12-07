@@ -534,6 +534,61 @@ Replace the example versions with the versions your organization has approved.
 Version arrays must use an extension identifier (`publisher.extension`), not a
 publisher-only key.
 
+**Allow only stable versions of one extension:**
+
+```env
+Marketplace__AllowedExtensions={"*":true,"ms-python.python":"stable"}
+```
+
+Prerelease versions of the Python extension are blocked; other extensions are
+unaffected.
+
+**Block one version of an extension, allow everything else:**
+
+```env
+Marketplace__AllowedExtensions={"*":true,"ms-python.python":["!2024.2.0"]}
+```
+
+The `!` prefix blocks only the listed version of the Python extension.
+
+**Pin an extension version to a target platform:**
+
+```env
+Marketplace__AllowedExtensions={"*":true,"ms-python.python":["2024.4.0@win32-x64"]}
+```
+
+For the Python extension, only version `2024.4.0` is allowed. When a request
+specifies a concrete platform, it must be `win32-x64`. Requests with no platform
+or a `universal` platform can also match the pin. Other extensions are unaffected.
+
+**Allow a publisher except for one extension:**
+
+```env
+Marketplace__AllowedExtensions__*=false
+Marketplace__AllowedExtensions__github=true
+Marketplace__AllowedExtensions__GitHub.Copilot=false
+```
+
+GitHub extensions are allowed except GitHub Copilot, because the extension rule
+takes precedence over the publisher rule. Other publishers are denied.
+
+**Load the allowlist from a remote JSON document:**
+
+```env
+Marketplace__Upstreaming__AllowedExtensions__Uri=https://config.contoso.example/allowed-extensions.json
+```
+
+Host `allowed-extensions.json` with the rules map as its contents:
+
+```json
+{
+  "*": false,
+  "GitHub.Copilot": true
+}
+```
+
+Do not include credentials in the URL. The remote policy takes precedence over inline rules. If the document cannot be loaded or is invalid, the marketplace denies all extensions.
+
 ## 3.4. Configure Display Names for publishers
 
 The Public Visual Studio Marketplace allows publishers to set a display name for their extensions. This is not the same as the publisher name provided with extensions, which is used to identify the publisher in the URL of the extension. The display name is used to show the publisher name in the VS Code Extension UI.
