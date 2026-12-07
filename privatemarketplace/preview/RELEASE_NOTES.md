@@ -1,39 +1,53 @@
 # Release Notes — Private Marketplace
 
-**Release:** `1.1.323`
+**Release:** `1.1.343`
 
-**Release date:** October 2026
+**Release date:** December 2026
 
 **Container image:** `mcr.microsoft.com/vsmarketplace/vscode-private-marketplace`
 
 ## Release Summary
 
-This release introduces opt-in cooldown controls for public extension updates and lets supported Azure App Configuration settings refresh without restarting the marketplace.
-
-It reduces upstream requests through improved version-history caching, repairs existing private extension publication dates, fixes expired-token handling for Azure Artifacts, and includes dependency and container runtime security updates.
+This release fixes update checks for large extension batches, improves publisher ID matching for Visual Studio extension policies, and updates the .NET runtime to address publicly disclosed vulnerabilities.
 
 ---
 
-## New Features
-- Administrators can delay offering newly updated public extensions by configuring an optional cooldown period, with exemptions for selected extensions.
-
-## Improvements
-- Repeated requests for permitted older extension versions reuse cached version history even when cooldown is disabled, reducing upstream requests.
-- Supported settings in Azure App Configuration now update without restarting the marketplace, including extension policies, homepage content, logging, and request retry and timeout settings. Changes are picked up even when the marketplace is idle. Connection settings, storage locations, and source identities and credentials still require a restart.
-
 ## Bug Fixes
-- Existing private extension publication dates are repaired automatically from retained version history, without rebuilding indexes or uploading extensions again.
-- Azure Artifacts connections no longer reuse an expired access token when a token refresh fails.
+- When Visual Studio extension support is enabled, allow-list rules now match public extensions by publisher ID when publisher details are missing and a valid marketplace link is available.
+- Update checks that request more than 50 extensions without specifying a page size now return the full batch.
 
 ## Security Updates
-- Updated MessagePack dependencies to address **CVE-2026-92707**.
-- Updated the .NET base container to runtime 10.0.14, including fixes for **CVE-2026-111497** and **CVE-2026-70197**.
+- Updated the .NET base container to runtime 10.0.15 to address **CVE-2026-109475**, **CVE-2026-109476**, **CVE-2026-114146**, **CVE-2026-114147**, and **CVE-2026-114149**.
 
 ## Upgrade Impact Summary
 
+Deploy a new immutable container tag to receive these fixes and runtime security updates. No configuration changes are required for existing VS Code deployments. Visual Studio extension support remains an opt-in preview and is off by default. There are no breaking changes.
+
+## Previous Release Versions
+
+<details>
+<summary><strong>v1.1.323 — October 2026</strong></summary>
+
+### New Features
+- Administrators can delay offering newly updated public extensions by configuring an optional cooldown period, with exemptions for selected extensions.
+
+### Improvements
+- Repeated requests for permitted older extension versions reuse cached version history even when cooldown is disabled, reducing upstream requests.
+- Supported settings in Azure App Configuration now update without restarting the marketplace, including extension policies, homepage content, logging, and request retry and timeout settings. Changes are picked up even when the marketplace is idle. Connection settings, storage locations, and source identities and credentials still require a restart.
+
+### Bug Fixes
+- Existing private extension publication dates are repaired automatically from retained version history, without rebuilding indexes or uploading extensions again.
+- Azure Artifacts connections no longer reuse an expired access token when a token refresh fails.
+
+### Security Updates
+- Updated MessagePack dependencies to address **CVE-2026-92707**.
+- Updated the .NET base container to runtime 10.0.14, including fixes for **CVE-2026-111497** and **CVE-2026-70197**.
+
+### Upgrade Impact Summary
+
 Upgrade to the latest release to receive these changes. Optional features remain opt-in.
 
-### Azure Artifacts endpoint configuration
+#### Azure Artifacts endpoint configuration
 
 Before upgrading an Azure Artifacts deployment using managed identity, configure:
 
@@ -42,7 +56,7 @@ Before upgrading an Azure Artifacts deployment using managed identity, configure
 
 Existing equivalent per-source settings also satisfy this requirement. Missing URLs prevent startup; changing only the image tag does not add them. Use environment-specific endpoints for sovereign/disconnected clouds. Connection-string sources retain their `EndPoint`; deployments without Azure Artifacts are unaffected.
 
-## Previous Release Versions
+</details>
 
 <details>
 <summary><strong>v1.1.261 — October 2026</strong></summary>

@@ -1,4 +1,4 @@
-*release version: 1.1.323*
+*release version: 1.1.343*
 
 ---
 
@@ -17,6 +17,8 @@ The Private Marketplace ships with these core capabilities:
 - **Flexible storage options**: Publish and manage extensions using either a file system directory or Azure Artifacts storage.
 - **Upstreaming**: [Optional] Include public extensions automatically from the [Visual Studio Marketplace](https://marketplace.visualstudio.com).
 - **Rehosting**: [Optional] Download and host extensions from the Public Visual Studio Marketplace for additional security governance and air-gapped environments.
+- **Extension allowlist**: [Optional] Control which publishers, extensions, and versions are allowed using [server-side rules or VS Code device management policy](#33-configuring-allowed-extensions).
+- **Extension cooldown**: [Optional, disabled by default] Delay offering newly updated public extension versions by a [configurable cooldown period](#optional-cooldown-for-public-extension-versions), with exemptions for selected extensions.
 - **Centralized rollout**: Roll out the Private Marketplace to your team through centralized group policy on Windows, macOS and Linux.
 - **Install and automatic updates**: Search and install extensions directly from VS Code and Visual Studio 2026. Receive automatic updates for new versions in the Private Marketplace.
 
@@ -95,8 +97,8 @@ The container details are:
 
 - Container Registry: `mcr.microsoft.com`
 - Image name: `vscode-private-marketplace`
-- Image tag: `1.1.323`
-- Full image URL: `mcr.microsoft.com/vsmarketplace/vscode-private-marketplace:1.1.323`
+- Image tag: `1.1.343`
+- Full image URL: `mcr.microsoft.com/vsmarketplace/vscode-private-marketplace:1.1.343`
 
 Without providing any configuration at all, the container should start and accept traffic over HTTP on port 8080. Basic information about the running application is shown on the root path `http://<my container hostname>:8080/`. But the application won't know where to read your private extensions from, which will be addressed in [a section below](#3-configure-the-container).
 
@@ -497,6 +499,99 @@ A rule key is `*`, a publisher (`microsoft`), or a single extension (`ms-python.
 > The service fails closed. If the policy cannot be loaded, or contains an invalid key, everything is denied rather than allowed. Note also that **no** configuration means allow all, while an explicitly empty `{}` policy means deny all.
 
 Policy changes take effect within one refresh interval, 300 seconds by default. In Azure Container Apps the rules are typically supplied as a single minified `AllowedExtensions` environment variable; use the `Set-AllowedExtensions.ps1` helper in the [deployment scripts](https://aka.ms/vspm/scripts), which verifies the stored value is still valid JSON afterwards.
+
+### Additional allowlist examples
+
+Use each example as a separate policy; remove previous allowlist settings before
+trying another.
+
+**Allow only selected extensions:**
+
+```env
+Marketplace__AllowedExtensions__*=false
+Marketplace__AllowedExtensions__GitHub.Copilot=true
+Marketplace__AllowedExtensions__ms-python.python=true
+```
+
+Only the two specified extensions are allowed; all others are denied.
+
+**Block one extension, allow everything else:**
+
+```env
+Marketplace__AllowedExtensions__*=true
+Marketplace__AllowedExtensions__GitHub.Copilot=false
+```
+
+The extension-specific rule takes precedence over the wildcard rule.
+
+**Allow only selected versions of one extension, allow all other extensions:**
+
+```env
+Marketplace__AllowedExtensions={"*":true,"ms-python.python":["2024.2.0","2024.4.0"]}
+```
+
+Replace the example versions with the versions your organization has approved.
+Version arrays must use an extension identifier (`publisher.extension`), not a
+publisher-only key.
+
+**Allow only stable versions of one extension:**
+
+```env
+Marketplace__AllowedExtensions={"*":true,"ms-python.python":"stable"}
+```
+
+Prerelease versions of the Python extension are blocked; other extensions are
+unaffected.
+
+**Block one version of an extension, allow everything else:**
+
+```env
+Marketplace__AllowedExtensions={"*":true,"ms-python.python":["!2024.2.0"]}
+```
+
+The `!` prefix blocks only the listed version of the Python extension.
+
+**Pin an extension version to a target platform:**
+
+```env
+Marketplace__AllowedExtensions={"*":true,"ms-python.python":["2024.4.0@win32-x64"]}
+```
+
+For the Python extension, only version `2024.4.0` is allowed. When a request
+specifies a concrete platform, it must be `win32-x64`. Requests with no platform
+or a `universal` platform can also match the pin. Other extensions are unaffected.
+
+**Allow a publisher except for one extension:**
+
+```env
+Marketplace__AllowedExtensions__*=false
+Marketplace__AllowedExtensions__github=true
+Marketplace__AllowedExtensions__GitHub.Copilot=false
+```
+
+GitHub extensions are allowed except GitHub Copilot, because the extension rule
+takes precedence over the publisher rule. Other publishers are denied.
+
+**Load the allowlist from a remote JSON document:**
+
+```env
+Marketplace__Upstreaming__AllowedExtensions__Uri=https://config.contoso.example/allowed-extensions.json
+```
+
+Host `allowed-extensions.json` with the rules map as its contents:
+
+```json
+{
+  "*": false,
+  "github": true,
+  "GitHub.Copilot": false
+}
+```
+
+This allows GitHub publisher extensions except GitHub Copilot, which is denied
+by the more specific extension rule. Other publishers are denied.
+
+Do not include credentials in the URL. The remote policy takes precedence over inline rules. If the document cannot be loaded or is invalid, the marketplace denies all extensions.
 
 ## 3.4. Configure Display Names for publishers
 
