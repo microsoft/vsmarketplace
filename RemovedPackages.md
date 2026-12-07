@@ -7,6 +7,8 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| zpl.wmj-extension-pack |  12/7/2026	| Spam |
+| formattter-publisher.formattter-addon | 12/7/2026	| Malware |
 | CopilotStatistics.github-copilot-stats	| 12/7/2026	| Malware |
 | Ebola-Chan-bot.copilot-chat-injection	| 12/6/2026	| Malware |
 | Ebola-Chan-bot.RemoteSSH-server-installer	| 12/5/2026	| Malware |
