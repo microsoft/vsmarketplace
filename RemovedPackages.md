@@ -7,6 +7,18 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| CobaltVSExtensions.CobaltBuild |  12/7/2026	| Spam |
+| cobaltvsextensions.CobaltCsv |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltFocus |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltImage |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltLens |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltLocale |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltNotes |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltOutput |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltRegex |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltSnap |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltThemes |  12/7/2026	| Spam |
+| CobaltVSExtensions.CobaltTidy |  12/7/2026	| Spam |
 | zpl.wmj-extension-pack |  12/7/2026	| Spam |
 | formattter-publisher.formattter-addon | 12/7/2026	| Malware |
 | CopilotStatistics.github-copilot-stats	| 12/7/2026	| Malware |
