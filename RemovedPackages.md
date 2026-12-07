@@ -7,6 +7,8 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| KilmanHeare.min-theme5 | 12/7/2026	| Malware |
+| FilsingerMarke.gta-6-theme-public | 12/7/2026	| Malware |
 | CobaltVSExtensions.CobaltBuild |  12/7/2026	| Spam |
 | cobaltvsextensions.CobaltCsv |  12/7/2026	| Spam |
 | CobaltVSExtensions.CobaltFocus |  12/7/2026	| Spam |
