@@ -1,6 +1,6 @@
 # Release Notes — Private Marketplace
 
-**Release:** `@VERSION@`
+**Release:** `1.1.343`
 
 **Release date:** December 2026
 
