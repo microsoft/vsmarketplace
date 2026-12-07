@@ -583,9 +583,13 @@ Host `allowed-extensions.json` with the rules map as its contents:
 ```json
 {
   "*": false,
-  "GitHub.Copilot": true
+  "github": true,
+  "GitHub.Copilot": false
 }
 ```
+
+This allows GitHub publisher extensions except GitHub Copilot, which is denied
+by the more specific extension rule. Other publishers are denied.
 
 Do not include credentials in the URL. The remote policy takes precedence over inline rules. If the document cannot be loaded or is invalid, the marketplace denies all extensions.
 
