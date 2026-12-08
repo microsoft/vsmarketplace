@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| sean0717.great-dark-icons | 12/8/2026 | Impersonation |
 | KilmanHeare.min-theme5 | 12/7/2026	| Malware |
 | FilsingerMarke.gta-6-theme-public | 12/7/2026	| Malware |
 | CobaltVSExtensions.CobaltBuild |  12/7/2026	| Spam |
