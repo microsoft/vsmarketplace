@@ -12,6 +12,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 | vysakhvs.antigravity-login | 12/9/2026 | Impersonation |
 | SciolaD.gta-6-theme-complete | 12/8/2026	| Malware |
 | sean0717.great-dark-icons | 12/8/2026 | Impersonation |
+| OrangeX4.hsnips | 12/9/2026 | Impersonation |
 | KilmanHeare.min-theme5 | 12/7/2026	| Malware |
 | FilsingerMarke.gta-6-theme-public | 12/7/2026	| Malware |
 | CobaltVSExtensions.CobaltBuild |  12/7/2026	| Spam |
