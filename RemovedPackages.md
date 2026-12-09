@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| DerrowKoverman.feles-theme-2 | 12/9/2026	| Malware |
 | qtax.file-worksets	| 12/9/2026	| Untrustworthy |
 | vysakhvs.antigravity-login | 12/9/2026 | Impersonation |
 | SciolaD.gta-6-theme-complete | 12/8/2026	| Malware |
