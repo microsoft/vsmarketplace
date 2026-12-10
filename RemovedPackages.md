@@ -7,6 +7,26 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| TracySoftware.Acrylic33 | 12/10/2026 | Malware |
+| TracySoftware.Birds365 | 12/10/2026 | Malware |
+| TracySoftware.WinClicker | 12/10/2026 | Malware |
+| TracySoftware.VisualSplash | 12/10/2026 | Malware |
+| TracySoftware.Tracy123 | 12/10/2026 | Malware |
+| TracySoftware.TracyBox | 12/10/2026 | Malware |
+| TracySoftware.TracyToolbar142 | 12/10/2026 | Malware |
+| TracySoftware.TarotTool | 12/10/2026 | Malware |
+| TracySoftware.SplashOLE | 12/10/2026 | Malware |
+| TracySoftware.InuiPad | 12/10/2026 | Malware |
+| TracySoftware.Puzzle15 | 12/10/2026 | Malware |
+| TracySoftware.PrintSizeConverter | 12/10/2026 | Malware |
+| TracySoftware.PaletteKit | 12/10/2026 | Malware |
+| TracySoftware.EtherWidget | 12/10/2026 | Malware |
+| TracySoftware.Emojiglot | 12/10/2026 | Malware |
+| TracySoftware.CryptoConverter | 12/10/2026 | Malware |
+| TracySoftware.Clickertool | 12/10/2026 | Malware |
+| TracySoftware.ChristianHolidays | 12/10/2026 | Malware |
+| TracySoftware.BlockPedia | 12/10/2026 | Malware |
+| TracySoftware.BitcoinToolbar | 12/10/2026 | Malware |
 | DerrowKoverman.feles-theme-2 | 12/9/2026	| Malware |
 | qtax.file-worksets	| 12/9/2026	| Untrustworthy |
 | vysakhvs.antigravity-login | 12/9/2026 | Impersonation |
