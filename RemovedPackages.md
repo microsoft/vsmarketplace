@@ -7,6 +7,10 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| sternisha.simple-light-pink-theme| 12/11/2026| Malware|
+| PaciniPierce.firefox-nightly-theme| 12/11/2026| Malware|
+| V8-Tech.v8-code-assistant  | 12/11/2026	| Malware |
+| rufp.rufp-plugin	| 12/11/2026	| Untrustworthy |
 | TracySoftware.Acrylic33 | 12/10/2026 | Malware |
 | TracySoftware.Birds365 | 12/10/2026 | Malware |
 | TracySoftware.WinClicker | 12/10/2026 | Malware |
