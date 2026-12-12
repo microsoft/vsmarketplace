@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| 6o8.explorer-sidekick | 12/12/2026	| Impersonation |
 | mohemedkhedr.mo | 12/12/2026	| Spam |
 | mohemedkhedr.cv-3d | 12/12/2026	| Spam |
 | sternisha.simple-light-pink-theme| 12/11/2026| Malware|
