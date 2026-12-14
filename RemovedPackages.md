@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| farinamfoghi.data-science-notebook-assist | 12/14/2026 | Malware|
 | orgitpo.orange-gitpod-theme | 12/13/2026 | Malware
 | 6o8.explorer-sidekick | 12/12/2026	| Impersonation |
 | mohemedkhedr.mo | 12/12/2026	| Spam |
