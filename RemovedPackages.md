@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| mira-radfurt.agentic-tabs | 12/16/2026 | Malware|
 | FlazHostCom.flazhost-xpose | 12/16/2026 | Malware|
 | GateTestHQ.gatetest | 12/16/2026 | Malware|
 | pink-slime.pink-slime | 12/14/2026	| Impersonation |
