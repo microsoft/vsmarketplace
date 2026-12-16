@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| GateTestHQ.gatetest | 12/16/2026 | Malware|
 | pink-slime.pink-slime | 12/14/2026	| Impersonation |
 | tokyo-night.nvtokyo | 12/14/2026	| Impersonation |
 | farinamfoghi.data-science-notebook-assist | 12/14/2026 | Malware|
