@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| boboan.xterminal | 12/18/2026 | Untrustworthy |
 | mira-radfurt.agentic-tabs | 12/16/2026 | Malware|
 | staffquery.staff-coding | 12/16/2026 | Malware|
 | FlazHostCom.flazhost-xpose | 12/16/2026 | Malware|
