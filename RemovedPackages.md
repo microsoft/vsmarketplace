@@ -12,6 +12,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 | larry369.command-pocket | 12/20/2026 | Untrustworthy |
 | floookay.vscode-wpm-monitor | 12/19/2026 | Impersonation |
 | nestjs.observe | 12/18/2026 | Impersonation |
+| boboan.xterminal | 12/18/2026 | Untrustworthy |
 | nullm0nk.xlsx-csv-viewer | 12/17/2026 | Untrustworthy |
 | mira-radfurt.agentic-tabs | 12/16/2026 | Malware|
 | staffquery.staff-coding | 12/16/2026 | Malware|
