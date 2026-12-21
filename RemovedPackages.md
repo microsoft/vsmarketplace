@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| WaseemAbbas.10xengineer-eda | 12/21/2026 | Untrustworthy |
 | jasperrosales.freeway | 12/21/2026 | Untrustworthy |
 | ElenderGoisGallas.portugues-puro-language-server | 12/21/2026 | Malware |
 | ElenderGoisGallas.pascal-lsp | 12/21/2026 | Malware |
