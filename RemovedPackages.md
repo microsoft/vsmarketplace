@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| crainer831.forgegui-studio-test123 | 12/24/2026 | Untrustworthy |
 | BenjaminTresler.essentials-for-dev | 12/22/2026 | Untrustworthy |
 | thanhpham0406.vscode-md-diff | 12/21/2026 | Untrustworthy |
 | WaseemAbbas.10xengineer-eda | 12/21/2026 | Untrustworthy |
