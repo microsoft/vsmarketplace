@@ -7,10 +7,11 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
-| crainer831.forgegui-studio-test123 | 12/24/2026 | Untrustworthy |
+| miaroter.shdgugd7316 | 12/24/2026 | Malware |
+| cedricbelt.vscoders-cedricbelt | 12/24/2026 | Malware |
+| crainer831.forgegui-studio-test123 | 12/24/2026 | Malware |
 | BenjaminTresler.essentials-for-dev | 12/22/2026 | Untrustworthy |
 | thanhpham0406.vscode-md-diff | 12/21/2026 | Untrustworthy |
-| WaseemAbbas.10xengineer-eda | 12/21/2026 | Untrustworthy |
 | jasperrosales.freeway | 12/21/2026 | Untrustworthy |
 | ElenderGoisGallas.portugues-puro-language-server | 12/21/2026 | Malware |
 | ElenderGoisGallas.pascal-lsp | 12/21/2026 | Malware |
