@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| naikmarketing.gasweb-full-gas | 12/24/2026 | Impersonation |
 | miaroter.shdgugd7316 | 12/24/2026 | Malware |
 | cedricbelt.vscoders-cedricbelt | 12/24/2026 | Malware |
 | crainer831.forgegui-studio-test123 | 12/24/2026 | Malware |
