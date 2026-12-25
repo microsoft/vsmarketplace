@@ -7,9 +7,9 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| astroskate.chemistry-decorators | 12/23/2026 | Malware|
 | BenjaminTresler.essentials-for-dev | 12/22/2026 | Untrustworthy |
 | thanhpham0406.vscode-md-diff | 12/21/2026 | Untrustworthy |
-| WaseemAbbas.10xengineer-eda | 12/21/2026 | Untrustworthy |
 | jasperrosales.freeway | 12/21/2026 | Untrustworthy |
 | ElenderGoisGallas.portugues-puro-language-server | 12/21/2026 | Malware |
 | ElenderGoisGallas.pascal-lsp | 12/21/2026 | Malware |
