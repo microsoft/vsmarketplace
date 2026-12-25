@@ -16,6 +16,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 | miaroter.shdgugd7316 | 12/24/2026 | Malware |
 | cedricbelt.vscoders-cedricbelt | 12/24/2026 | Malware |
 | crainer831.forgegui-studio-test123 | 12/24/2026 | Malware |
+| astroskate.chemistry-decorators | 12/23/2026 | Malware|
 | BenjaminTresler.essentials-for-dev | 12/22/2026 | Untrustworthy |
 | thanhpham0406.vscode-md-diff | 12/21/2026 | Untrustworthy |
 | jasperrosales.freeway | 12/21/2026 | Untrustworthy |
