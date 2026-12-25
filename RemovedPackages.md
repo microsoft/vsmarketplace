@@ -7,6 +7,11 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| GustavoDagelia.essentials-for-dev-test12312 | 12/25/2026 | Malware |
+| GustavoDelaviera.xxdddhhdh783 | 12/25/2026 | Malware |
+| GustavoDelaviera.xxdddhhdh78333 | 12/25/2026 | Malware |
+| RobertJyn.Shdgugd7315 | 12/25/2026 | Malware |
+| RobertJyn.HDHJudguj8361 | 12/25/2026 | Malware |
 | naikmarketing.gasweb-full-gas | 12/24/2026 | Impersonation |
 | miaroter.shdgugd7316 | 12/24/2026 | Malware |
 | cedricbelt.vscoders-cedricbelt | 12/24/2026 | Malware |
