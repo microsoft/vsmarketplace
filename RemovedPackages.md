@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| DeeSyntax.syntax-buddy | 12/25/2026 | Untrustworthy |
 | GustavoDagelia.essentials-for-dev-test12312 | 12/25/2026 | Malware |
 | GustavoDelaviera.xxdddhhdh783 | 12/25/2026 | Malware |
 | GustavoDelaviera.xxdddhhdh78333 | 12/25/2026 | Malware |
