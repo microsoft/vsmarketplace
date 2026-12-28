@@ -7,6 +7,9 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| m0m0.m0m0-35-folding| 12/28/2026 | Impersonation |
+| m0m0.m0m0-34-multi-search | 12/28/2026 | Impersonation |
+| m0m0.m0m0-33-project-manager | 12/28/2026 | Impersonation |
 | adam-bouafia.azure-explorer | 12/26/2026 | Untrustworthy |
 | DeeSyntax.syntax-buddy | 12/25/2026 | Untrustworthy |
 | GustavoDagelia.essentials-for-dev-test12312 | 12/25/2026 | Malware |
