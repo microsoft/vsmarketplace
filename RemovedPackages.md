@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| alexandrucpetrini.opencode-terminal-sidebar | 12/29/2026 | Impersonation |
 | m0m0.m0m0-35-folding| 12/28/2026 | Impersonation |
 | m0m0.m0m0-34-multi-search | 12/28/2026 | Impersonation |
 | m0m0.m0m0-33-project-manager | 12/28/2026 | Impersonation |
