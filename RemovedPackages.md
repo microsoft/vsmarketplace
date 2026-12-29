@@ -7,6 +7,18 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| xWowanx.A3-Times-Azlat-Download76-BEST                                | 12/29/2026 | Spam     |
+| xWowanx.BEST-1st-Studio-Siberian-Mouse-Masha-And-Veronika-Babko       | 12/29/2026 | Spam     |
+| xWowanx.Dolcemodz-Sophie-Sets-1-38-kafchah                            | 12/29/2026 | Spam     |
+| xWowanx.Image-Line-Newtone-Vst-Rar-HOT                                | 12/29/2026 | Spam     |
+| xWowanx.Solucionario-De-Ingenieria-Economica-De-Degarmo-12-Edl-annmad | 12/29/2026 | Spam     |
+| xWowanx.Srirastu-Subhamastu-Kannada-Movie-UPDATED-Download            | 12/29/2026 | Spam     |
+| xWowanx.VERIFIED-Desi-Boyz-Movie-Download-Mobile-Mp4-Hd               | 12/29/2026 | Spam     |
+| pooolll.Pilgrim-Treasure-Island-Sample-Library-WAV                    | 12/29/2026 | Spam     |
+| pooolll.Starboy-Sample-Pack-And-Drum-Kit-WAV                          | 12/29/2026 | Spam     |
+| pooolll.HD-Online-Player-Ramayana--The-Epic-In-Hindi-Torre-LINK       | 12/29/2026 | Spam     |
+| pooolll.GEOMETRY-DASH-NOCLIP-I-Dont-Rly-Hack-FULL                     | 12/29/2026 | Spam     |
+| pooolll.BEST-Free-Download-Video-Mesum-Larangan-Badung-Bergetar       | 12/29/2026 | Spam     |
 | m0m0.m0m0-35-folding| 12/28/2026 | Impersonation |
 | m0m0.m0m0-34-multi-search | 12/28/2026 | Impersonation |
 | m0m0.m0m0-33-project-manager | 12/28/2026 | Impersonation |
