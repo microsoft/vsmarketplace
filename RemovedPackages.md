@@ -7,6 +7,7 @@ Scanning is not perfect. Community partnership is a very valuable part of the ov
 
 | Extension Identifier | Removal Date | Type |
 |---|---|---|
+| alexandrucpetrini.opencode-terminal-sidebar | 12/29/2026 | Impersonation |
 | xWowanx.A3-Times-Azlat-Download76-BEST                                | 12/29/2026 | Spam     |
 | xWowanx.BEST-1st-Studio-Siberian-Mouse-Masha-And-Veronika-Babko       | 12/29/2026 | Spam     |
 | xWowanx.Dolcemodz-Sophie-Sets-1-38-kafchah                            | 12/29/2026 | Spam     |
